@@ -5,12 +5,18 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#000000"
+    },
     "scheme": "taskreminder",
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.example.taskreminder",
       "infoPlist": {
-        "UIBackgroundModes": ["fetch", "remote-notification"]
+        "UIBackgroundModes": [
+          "fetch",
+          "remote-notification"
+        ]
       }
     },
     "android": {
@@ -24,6 +30,11 @@
           "color": "#ffffff"
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "46b2fcfb-a629-4bc2-9f0d-5ff8e00e9274"
+      }
+    }
   }
 }
