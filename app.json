@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "TaskReminder",
+    "slug": "taskreminder-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "taskreminder",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.taskreminder",
+      "infoPlist": {
+        "UIBackgroundModes": ["fetch", "remote-notification"]
+      }
+    },
+    "android": {
+      "package": "com.example.taskreminder",
+      "useNextNotificationsApi": true
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#ffffff"
+        }
+      ]
+    ]
+  }
+}
